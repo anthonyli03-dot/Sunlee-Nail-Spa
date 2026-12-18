@@ -1,0 +1,355 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sunlee Nail & Spa</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      color: #29251f;
+
+      background: #faf8f3;
+
+    }
+
+    header {
+
+      padding: 25px 8%;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      background: #fff;
+
+    }
+
+    header h2 {
+
+      letter-spacing: 3px;
+
+      color: #a88954;
+
+    }
+
+    nav a {
+
+      margin-left: 22px;
+
+      text-decoration: none;
+
+      color: #333;
+
+    }
+
+    .hero {
+
+      min-height: 550px;
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: center;
+
+      align-items: center;
+
+      text-align: center;
+
+      padding: 40px 20px;
+
+      background: linear-gradient(
+
+        rgba(0,0,0,.35),
+
+        rgba(0,0,0,.35)
+
+      ), url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1600');
+
+      background-size: cover;
+
+      background-position: center;
+
+      color: white;
+
+    }
+
+    .hero h1 {
+
+      font-size: 55px;
+
+      margin-bottom: 20px;
+
+    }
+
+    .hero p {
+
+      font-size: 19px;
+
+      margin-bottom: 30px;
+
+    }
+
+    .btn {
+
+      background: #b79a69;
+
+      color: white;
+
+      padding: 15px 30px;
+
+      text-decoration: none;
+
+      border-radius: 4px;
+
+      display: inline-block;
+
+    }
+
+    section {
+
+      padding: 75px 8%;
+
+      text-align: center;
+
+    }
+
+    section h2 {
+
+      font-size: 32px;
+
+      margin-bottom: 25px;
+
+    }
+
+    .services {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+      gap: 25px;
+
+      margin-top: 35px;
+
+    }
+
+    .service {
+
+      background: white;
+
+      padding: 35px 20px;
+
+      border-radius: 8px;
+
+    }
+
+    .service h3 {
+
+      color: #a88954;
+
+      margin-bottom: 12px;
+
+    }
+
+    .about {
+
+      background: #eee8dc;
+
+      line-height: 1.8;
+
+    }
+
+    .contact {
+
+      background: #29251f;
+
+      color: white;
+
+    }
+
+    footer {
+
+      padding: 20px;
+
+      text-align: center;
+
+      background: #171511;
+
+      color: white;
+
+    }
+
+    @media(max-width: 600px) {
+
+      header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+      }
+
+      nav a {
+
+        margin: 8px;
+
+      }
+
+      .hero h1 {
+
+        font-size: 38px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h2>SUNLEE</h2>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#services">Services</a>
+
+    <a href="#about">About</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+</header>
+
+<div class="hero" id="home">
+
+  <h1>Beauty at Your Fingertips</h1>
+
+  <p>Relax, refresh, and experience beautiful nails at Sunlee Nail & Spa.</p>
+
+  <a href="#contact" class="btn">Book Your Visit</a>
+
+</div>
+
+<section id="services">
+
+  <h2>Our Services</h2>
+
+  <p>Discover the perfect treatment for your style.</p>
+
+  <div class="services">
+
+    <div class="service">
+
+      <h3>Manicures</h3>
+
+      <p>Beautiful nails with a clean and polished finish.</p>
+
+    </div>
+
+    <div class="service">
+
+      <h3>Pedicures</h3>
+
+      <p>Relax and refresh with our pedicure services.</p>
+
+    </div>
+
+    <div class="service">
+
+      <h3>Acrylic Nails</h3>
+
+      <p>Custom nail shapes, lengths and designs.</p>
+
+    </div>
+
+    <div class="service">
+
+      <h3>Gel & Nail Art</h3>
+
+      <p>Creative designs and beautiful gel finishes.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="about" id="about">
+
+  <h2>Welcome to Sunlee Nail & Spa</h2>
+
+  <p>
+
+    Your beauty and relaxation are our priorities.
+
+    We aim to provide a welcoming environment where
+
+    you can relax, enjoy quality nail care and leave
+
+    feeling refreshed and confident.
+
+  </p>
+
+</section>
+
+<section id="contact" class="contact">
+
+  <h2>Visit Us Today</h2>
+
+  <p>Sunlee Nail & Spa</p>
+
+  <p>Fort Lauderdale, Florida</p>
+
+  <br>
+
+  <a class="btn"
+
+     href="https://www.google.com/maps/search/?api=1&query=Sunlee+Nail+and+Spa+Fort+Lauderdale+Florida">
+
+     Get Directions
+
+  </a>
+
+</section>
+
+<footer>
+
+  <p>© 2026 Sunlee Nail & Spa. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+
+</html>
